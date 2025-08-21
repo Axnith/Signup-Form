@@ -1,0 +1,47 @@
+body{
+  background-color:  rgb(10,25,47);
+}
+.main{
+  background-color:white;
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 550px;
+  margin-left:40px;
+  margin-top:55px;
+  margin-left: 385px;
+ }
+ .title-container{
+  background-color: rgb(71, 71, 185);
+  color:white;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom:10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-weight: 700;
+ }
+ .input{
+  display:flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  margin-left: 20px;
+  margin-right: 50px;
+ }
+ .sign-up-button{
+  margin-left:35px;
+  width:400px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  background-color: rgb(0, 21, 255);
+  border: 0;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  cursor: pointer;
+ }
+ .js-display-submission{
+  text-align: center;
+ }
+ .js-display{
+  color:red;
+ }
